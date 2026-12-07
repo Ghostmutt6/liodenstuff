@@ -1,15 +1,9 @@
-﻿```css
-body {
-  background: url('https://i.imgur.com/jhPmbZC.jpeg') center center fixed !important;
+﻿body {
+  background: url("https://i.imgur.com/jhPmbZC.jpeg") center center / cover no-repeat fixed !important;
   color: #e00000 !important;
-  background-repeat: no-repeat !important;
-  background-attachment: fixed !important;
-  background-position: center !important;
-  -webkit-background-size: cover !important;
-  background-size: cover !important;
 }
 
-div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
+div.container.main > div:nth-child(1) > nav > div.navbar-header > a > img {
   content: url("https://i.imgur.com/kjnC9ck.png") !important;
   width: 152px !important;
   position: relative;
@@ -18,7 +12,7 @@ div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
 
 .col-md-9 {
   background: transparent !important;
-  border-right: none
+  border-right: none;
 }
 
 ::-webkit-scrollbar {
@@ -31,7 +25,7 @@ div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(255,255,255,0.42);
+  background: rgba(255, 255, 255, 0.42);
   border-radius: 0px !important;
   width: 15px !important;
 }
@@ -42,13 +36,13 @@ div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
 }
 
 .container.main {
-  background: rgba(113,0,0,0.09) !important;
+  background: rgba(113, 0, 0, 0.09) !important;
   border: none;
   border-radius: 0px;
 }
 
 .navbar {
-  background: rgba(148,144,141,0.25) !important;
+  background: rgba(148, 144, 141, 0.25) !important;
   border: none !important;
 }
 
@@ -58,7 +52,10 @@ div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
   transition: 0.5s !important;
 }
 
-.navbar li a:hover, .navbar-default .navbar-toggle:hover, .navbar-default .navbar-toggle:focus, .navbar-default .navbar-toggle {
+.navbar li a:hover,
+.navbar-default .navbar-toggle:hover,
+.navbar-default .navbar-toggle:focus,
+.navbar-default .navbar-toggle {
   background: none !important;
   color: #94908d !important;
   border-radius: 10px !important;
@@ -66,13 +63,13 @@ div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
 }
 
 .topbar {
-  background: rgba(148,144,141,0.2) !important;
+  background: rgba(148, 144, 141, 0.2) !important;
   color: #f0f0f0 !important;
   border: none;
 }
 
 #commentBox {
-  background: rgba(195,194,190,0.1);
+  background: rgba(195, 194, 190, 0.1);
   color: #f0f0f0 !important;
   border: none !important;
   border-radius: 3px !important;
@@ -83,7 +80,7 @@ div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
 }
 
 .breadcrumb {
-  background: rgba(218,217,215,0.1) !important;
+  background: rgba(218, 217, 215, 0.1) !important;
   border: none;
   color: #f0f0f0 !important;
   border-radius: 4px !important;
@@ -98,30 +95,30 @@ div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
   color: #f0f0f0 !important;
   position: absolute;
   right: 13%;
-  z-index: 100
+  z-index: 100;
 }
 
 @media only screen and (max-width: 1199px) and (min-width: 992px) {
   .breadcrumb::after {
-    right: 20%
+    right: 20%;
   }
 }
 
 @media only screen and (max-width: 991px) and (min-width: 768px) {
   .breadcrumb::after {
-    right: 20%
+    right: 20%;
   }
 }
 
 @media only screen and (max-width: 767px) {
   .breadcrumb::after {
-    right: 22%
+    right: 22%;
   }
 }
 
 input.floatright,
 input.floatright:hover {
-  background: rgba(218,217,215,0.2) !important;
+  background: rgba(218, 217, 215, 0.2) !important;
   border: none !important;
   border-radius: 0px !important;
   color: #f0f0f0 !important;
@@ -129,7 +126,7 @@ input.floatright:hover {
 
 button.button,
 button.button:hover {
-  background: rgba(218,217,215,0.2) !important;
+  background: rgba(218, 217, 215, 0.2) !important;
   border: none !important;
   border-radius: 3px !important;
   text-shadow: none !important;
@@ -139,7 +136,7 @@ button.button:hover {
 .alert,
 .alert-warning,
 .alert-danger {
-  background: rgba(195,194,190,0.2) !important;
+  background: rgba(195, 194, 190, 0.2) !important;
   border: none !important;
   color: #f0f0f0 !important;
   border-radius: 4px !important;
@@ -164,7 +161,7 @@ h3 {
 }
 
 .panel {
-  background: rgba(195,194,190,0.2) !important;
+  background: rgba(195, 194, 190, 0.2) !important;
   color: #f0f0f0 !important;
   box-shadow: none !important;
   border: none !important;
@@ -178,25 +175,25 @@ h3 {
 }
 
 .s-chat-message:nth-child(even) {
-  background: rgba(218,217,215,0.2) !important;
+  background: rgba(218, 217, 215, 0.2) !important;
   color: #f0f0f0 !important;
-  border: none !important
+  border: none !important;
 }
 
 .s-chat-message:nth-child(odd) {
-  background: rgba(195,194,190,0.2) !important;
+  background: rgba(195, 194, 190, 0.2) !important;
   color: #f0f0f0 !important;
-  border: none !important
+  border: none !important;
 }
 
 .s-chat-message__pinned {
-  background: rgba(195,194,190,0.3) !important;
+  background: rgba(195, 194, 190, 0.3) !important;
   color: #f0f0f0 !important;
-  border: none !important
+  border: none !important;
 }
 
 #chatMessageList[data-pings="enabled"] .s-chat-message_mention {
-  background-color: rgba(194,187,182,0.4) !important;
+  background-color: rgba(194, 187, 182, 0.4) !important;
   border-left: none;
 }
 
@@ -205,7 +202,7 @@ h3 {
 }
 
 html.nolayout body {
-  background: none !important
+  background: none !important;
 }
 
 #accountoptionspanel .left,
@@ -214,13 +211,13 @@ html.nolayout body {
 #sparring,
 #allies .left,
 #editdetailspanel .right {
-  background: rgba(148,144,141,0.2) !important
+  background: rgba(148, 144, 141, 0.2) !important;
 }
 
 button#label_currentChannel {
-  background: rgba(148,144,141,0.3) !important;
+  background: rgba(148, 144, 141, 0.3) !important;
   color: #f0f0f0 !important;
-  border: none !important
+  border: none !important;
 }
 
 #lion_image {
@@ -233,7 +230,7 @@ table#player img {
 }
 
 .inner-table .left {
-  background: rgba(218,217,215,0.2) !important;
+  background: rgba(218, 217, 215, 0.2) !important;
   color: #f0f0f0 !important;
   border-radius: 0px !important;
   border-top-left-radius: 5px 5px !important;
@@ -241,15 +238,16 @@ table#player img {
 }
 
 .inner-table .right {
-  background: rgba(195,194,190,0.2) !important;
+  background: rgba(195, 194, 190, 0.2) !important;
   color: #f0f0f0 !important;
   border-radius: 0px !important;
   border-top-right-radius: 5px 5px !important;
   border-bottom-right-radius: 5px 5px !important;
 }
 
-td.right, #about .right > td {
-  background: rgba(148,144,141,0.1) !important;
+td.right,
+#about .right > td {
+  background: rgba(148, 144, 141, 0.1) !important;
   color: #ffffff !important;
   border-radius: 0px !important;
 }
@@ -258,7 +256,8 @@ td.right, #about .right > td {
   color: #ff0000 !important;
 }
 
-.right_odd, #clans .left {
+.right_odd,
+#clans .left {
   background: none !important;
   border: none !important;
   visibility: hidden !important;
@@ -271,56 +270,50 @@ td.right, #about .right > td {
 
 .cave-grid,
 .mound-grid {
-  background: rgba(218,217,215,0.1) !important;
+  background: rgba(218, 217, 215, 0.1) !important;
   border: none !important;
   border-radius: 3px !important;
   color: #f0f0f0 !important;
 }
 
-.feature {
-  background: rgba(218,217,215,0.1) !important;
-  color: #f0f0f0 !important;
-  border: none !important;
-  border-radius: 3px !important
-}
-
 .feature,
 div.left {
-  background: rgba(218,217,215,0.1) !important;
-  border: none;
-  border-radius: 0px !important
+  background: rgba(218, 217, 215, 0.1) !important;
+  color: #f0f0f0 !important;
+  border: none !important;
+  border-radius: 0px !important;
 }
 
 input,
 select,
 textarea,
 select[disabled] {
-  background: rgba(195,194,190,0.3) !important;
+  background: rgba(195, 194, 190, 0.3) !important;
   border: none !important;
   border-radius: 0px !important;
   color: #f0f0f0 !important;
   box-shadow: none !important;
-  text-shadow: none !important
+  text-shadow: none !important;
 }
 
 .item-header {
-  background: rgba(148,144,141,0.3) !important;
+  background: rgba(148, 144, 141, 0.3) !important;
   color: #f0f0f0 !important;
   border-radius: 0px !important;
 }
 
 .item {
-  background: rgba(195,194,190,0.1) !important;
+  background: rgba(195, 194, 190, 0.1) !important;
   border: none !important;
-  border-radius: 0px !important
+  border-radius: 0px !important;
 }
 
 div.slider.round {
-  background: #fff !important;
+  background: #ffffff !important;
 }
 
 div.slider.round::before {
-  background: #dad9d7 !important
+  background: #dad9d7 !important;
 }
 
 a:link,
@@ -336,87 +329,78 @@ a:hover {
 .top,
 .bottom,
 th {
-  background: rgba(195,194,190,0.2) !important;
+  background: rgba(195, 194, 190, 0.2) !important;
   color: #f0f0f0 !important;
-  border-radius: 0px
+  border-radius: 0px;
 }
 
 .progress {
-  background: rgba(195,194,190,0.4) !important;
+  background: rgba(195, 194, 190, 0.4) !important;
   border: none;
   color: #f0f0f0 !important;
-  border-radius: 2px !important
+  border-radius: 2px !important;
 }
 
 .progress-bar {
-  background: rgba(49,48,46,0.9) !important;
+  background: rgba(49, 48, 46, 0.9) !important;
   color: #f0f0f0 !important;
   border-radius: 0px !important;
 }
 
 .progress div {
-  color: #f0f0f0 !important
+  color: #f0f0f0 !important;
 }
 
 img[src$="nestingbanner.png"] {
-  background: url('https://static.lioden.com/images/dynamic/backgrounds/graveyardnight.png');
+  background: url("https://static.lioden.com/images/dynamic/backgrounds/graveyardnight.png") 0% 0% / 100% no-repeat !important;
   height: 60px !important;
   width: 260px !important;
   padding-left: 100%;
-  background-size: 100%;
 }
 
 img[src$="prideoverviewbanner.png"] {
-  background: url('https://static.lioden.com/images/dynamic/backgrounds/ChampionshipsNightBG.png') !important;
+  background: url("https://static.lioden.com/images/dynamic/backgrounds/ChampionshipsNightBG.png") 0% 0% / 100% no-repeat !important;
   padding-left: 100%;
-  background-size: 100%;
-  background-repeat: no-repeat !important;
-  background-position: 0% 0% !important;
   height: 60px !important;
   width: 260px !important;
 }
 
 img[src$="unsortedlionsbanner.png"] {
-  background: url('https://static.lioden.com/images/dynamic/backgrounds/desertcave.png') !important;
+  background: url("https://static.lioden.com/images/dynamic/backgrounds/desertcave.png") 0% 0% / 100% no-repeat !important;
   height: 60px !important;
   width: 260px !important;
   padding-left: 100%;
-  background-position: 0% 0% !important;
-  background-size: 100%;
 }
 
 img[src$="cavedefault.jpg"] {
-  background: url('https://static.lioden.com/images/dynamic/backgrounds/nightmares.png') !important;
+  background: url("https://static.lioden.com/images/dynamic/backgrounds/nightmares.png") 0% 80% / 100% no-repeat !important;
   padding-left: 100%;
   height: 130px !important;
-  background-position: 0% 80% !important;
   width: 240px !important;
 }
 
 .mound-grid img {
-  background: url("https://static.lioden.com/images/dynamic/backgrounds/nightmares.png");
+  background: url("https://static.lioden.com/images/dynamic/backgrounds/nightmares.png") 50% 60% / 100% no-repeat !important;
   width: 0;
   height: 0;
   padding-top: 92px !important;
   padding-right: 130px;
-  background-size: 100% !important;
-  background-position: 50% 60% !important;
 }
 
 img[src$="silver.png"] {
-  content: url('https://i.imgur.com/248oA1g.png') !important;
+  content: url("https://i.imgur.com/248oA1g.png") !important;
   width: 20px !important;
 }
 
 img[src$="gold.png"] {
-  content: url('https://i.imgur.com/JuepnJA.png') !important;
+  content: url("https://i.imgur.com/JuepnJA.png") !important;
   width: 20px !important;
 }
 
 div.container.footer.center.white.visible-lg.visible-md.visible-sm,
 div.container.footer.center.white.visible-lg.visible-md.visible-sm a {
   color: #f0f0f0 !important;
-  text-shadow: none !important
+  text-shadow: none !important;
 }
 
 @media only screen and (max-width: 767px) {
@@ -436,4 +420,3 @@ div.container.footer.center.white.visible-lg.visible-md.visible-sm a {
     width: 790px;
   }
 }
-```
